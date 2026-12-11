@@ -65,7 +65,7 @@ $$\text{Final Acceptance Constraint:} \quad \text{acc}_{n-1} === 1$$
 - **Hacker's Takeaway:** Adversaries bypass multi-round security when challenge randomness is correlated across rounds, when dynamic round inputs allow truncation, or when early-exit branches prematurely accept proofs.
 - **The Fix:** Enforce mutual independence of round challenges, mandate hardcoded round constants (n ≥ 128 for gold standard), disallow early-exit logic, and accumulate all round predicates into the final constraint system.
 
----
+--
 
 ## My Handwritten Notes Below
 <img width="1201" height="1600" alt="Image 01" src="https://github.com/user-attachments/assets/eda31675-0b56-4765-8771-d70aefff59b8" />
