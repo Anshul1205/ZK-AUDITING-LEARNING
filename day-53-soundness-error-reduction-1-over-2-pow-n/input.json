@@ -1,0 +1,4 @@
+{
+    "verifier_challenges": ["1", "0", "1", "1"],
+    "prover_responses": ["1", "1", "0", "0"]
+}
